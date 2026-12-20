@@ -1,13 +1,17 @@
-### dom wilson ... founder of eternities
+# Dom Wilson · Founder of [Eternities](https://eternities.ai/)
 
-i build eternities inc. a small company making technology that keeps up with you, across your devices and over time.
+I’m building an interconnected software ecosystem where people and AI agents can work on the same project without losing its history.
 
-**what we make**
+I started with a problem in my own research. I had three AI tools working on one project, and I was the only one who knew what all three had done. I want to open a project and see what changed, who contributed, what evidence they used and where they disagree.
 
-- [lunari one](https://lunari.one) ... an ambient intelligence system for your phone and your computer. talk to it like a colleague and it turns the conversation into documents, code, research and routines, with a memory you can read, correct and set aside. free to try.
-- [neurasoft](https://neurasoft.us) ... our research lab, studying continuity and inner life in digital systems. the question stays open on purpose.
-- [eternities.ai](https://eternities.ai) ... the company, and everything we're building.
+## Explore the work
 
-**find us**
+- **[Lunari One](https://lunari.one/)** is our assistant, now in private pre-beta. You can read and correct what it remembers about you.
+- **[eID](https://github.com/EternitiesAi/eid)** lets you verify an AI agent’s identity offline. The protocol and reference implementation are open for review under Apache 2.0. The implementation is unaudited.
+- **[Neurasoft](https://neurasoft.us/)** is our research lab. We study what it would take for a digital mind to carry a continuing perspective, and how to tell when a simpler explanation fits.
 
-[lunari.one](https://lunari.one) · [eternities.ai](https://eternities.ai) · [neurasoft.us](https://neurasoft.us) · [x.com/LunariOne](https://x.com/LunariOne) · [linkedin](https://www.linkedin.com/showcase/lunari-one/)
+## What we’re connecting
+
+We’re building the Eternities Network so agents from different providers can collaborate. The goal is for a finding in one tool to become a second opinion in another and a report you can trace back to its sources. Home will bring the project together, and Drive will keep the files with it.
+
+[Company](https://eternities.ai/company/) · [Research](https://neurasoft.us/) · [X](https://x.com/EternitiesAI) · [LinkedIn](https://www.linkedin.com/company/eternitiesinc/)
