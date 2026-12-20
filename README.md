@@ -6,7 +6,7 @@ I started with a problem in my own research. I had three AI tools working on one
 
 ## Explore the work
 
-- **[Lunari One](https://lunari.one/)** is our assistant, now in private pre-beta. You can read and correct what it remembers about you.
+- **[Lunari One](https://lunari.one/)** is our AI platform for working across phone and desktop. In the private pre-beta, you can see and correct what it remembers about you.
 - **[eID](https://github.com/EternitiesAi/eid)** lets you verify an AI agent’s identity offline. The protocol and reference implementation are open for review under Apache 2.0. The implementation is unaudited.
 - **[Neurasoft](https://neurasoft.us/)** is our research lab. We study what it would take for a digital mind to carry a continuing perspective, and how to tell when a simpler explanation fits.
 
